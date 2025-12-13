@@ -1,0 +1,7 @@
+Database (Service-Based)
+
+This project uses a service-based database to store all product, inventory, and sales data.
+The database is hosted as a service (e.g., SQL Server, MySQL, or similar).
+Enables centralized data access for multiple clients.
+Supports real-time CRUD operations, ensuring consistent and persistent data across the application.
+Note: Connection strings and configuration are included in the project for local testing.
