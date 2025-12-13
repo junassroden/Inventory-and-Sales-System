@@ -1,0 +1,7 @@
+Classes
+
+The project is organized into several classes to handle database operations and application logic:
+AppDB.cs – Main class to initialize and manage database connections and application-wide settings.
+IDatabase.cs – Interface defining standard database operations (CRUD) to ensure consistency across implementations.
+SqlDatabase.cs – Implements IDatabase interface, handling all SQL-based operations such as queries, inserts, updates, and deletes.
+Program.cs – Entry point of the application that starts the WinForms application and initializes necessary resources.
