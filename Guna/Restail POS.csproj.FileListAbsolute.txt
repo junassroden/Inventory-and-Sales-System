@@ -1,0 +1,58 @@
+C:\Users\Marl\source\repos\Restail POS\Restail POS\bin\Debug\Restail POS.exe.config
+C:\Users\Marl\source\repos\Restail POS\Restail POS\bin\Debug\Restail POS.exe
+C:\Users\Marl\source\repos\Restail POS\Restail POS\bin\Debug\Restail POS.pdb
+C:\Users\Marl\source\repos\Restail POS\Restail POS\bin\Debug\Guna.UI2.dll
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.AssemblyReference.cache
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.CustomerForm.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.MainForm.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.InventoryForm.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.PointofSale.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.Properties.Resources.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail_POS.SupplierForm.resources
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.GenerateResource.cache
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.CoreCompileInputs.cache
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.CopyComplete
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.exe
+C:\Users\Marl\source\repos\Restail POS\Restail POS\obj\Debug\Restail POS.pdb
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.exe
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.pdb
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.exe.config
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.exe
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.pdb
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\bin\Debug\Guna.UI2.dll
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.exe.config
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.CustomerForm.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.MainForm.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.InventoryForm.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.PointofSale.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Properties.Resources.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.SupplierForm.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail .7A8E0E68.Up2Date
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddSupplier.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddCustomers.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddInventory.resources
+C:\Users\HP\Desktop\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.StatusCustomer.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.exe.config
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.exe
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\bin\Debug\Restail POS.pdb
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\bin\Debug\Guna.UI2.dll
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.AssemblyReference.cache
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.exe.config
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddCustomers.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddInventory.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.AddSupplier.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.CustomerForm.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.MainForm.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.InventoryForm.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.PointofSale.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Forms.StatusCustomer.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.Properties.Resources.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail_POS.SupplierForm.resources
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.GenerateResource.cache
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail .7A8E0E68.Up2Date
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.exe
+C:\Users\HP\Desktop\Pang GitHub\FinalAceved\New folder (2)\Restail POS\Restail POS\obj\Debug\Restail POS.pdb
